@@ -1,0 +1,1 @@
+const AddBtn = document.querySelector('.new-ticket-btn');

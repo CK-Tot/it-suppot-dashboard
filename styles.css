@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Color Sytem */
+:root {
+  --color-primary: #003bb5;
+   --bg-color: #faf8fa;
+  --color-background: #f8f9fc;
+  --color-surface: #ffffff;
+  --color-text: #101828;
+  --color-muted: #667085;
+  --color-success: #16a34a;
+  --color-border: #e5e7eb;
+}
+
+:root {
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+}
+
+body {
+    background: var(--bg-color);
+}
